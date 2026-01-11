@@ -7,10 +7,11 @@
     "build": "next build",
     "start": "next start",
     "lint": "eslint",
-    "email:dev": "email dev"
+    "email:dev": "email dev --dir app/emails"
   },
   "dependencies": {
     "@react-email/components": "1.0.4",
+    "@react-email/tailwind": "^2.0.3",
     "next": "16.1.1",
     "react": "19.2.3",
     "react-dom": "19.2.3"
